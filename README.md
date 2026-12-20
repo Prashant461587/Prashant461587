@@ -1,10 +1,20 @@
-# FinOpsFlow – Cloud Cost Optimization and Analytics
+# Hi there! I'm Prashant Chauhan
 
-## Project Overview
+MCA Student | Python | Data Analytics | Frontend Development
+
+## About Me
+- Currently pursuing MCA.
+- Learning Data Analytics and Python.
+- Interested in Cloud Computing, AI and Data Analytics.
+- Working on practical software and analytics projects.
+
+## Featured Project: FinOpsFlow
+
+**Cloud Cost Optimization and Analytics**
+
 FinOpsFlow is a cloud cost optimization and analytics project designed to analyze cloud expenditure, calculate unit economics, detect unusual cost patterns, and generate cost alerts.
 
-## Module 3 – Advanced Analytics
-This module focuses on:
+### Module 3 – Advanced Analytics
 
 1. Unit Economics Analysis
 2. Cost Per Active User
@@ -13,7 +23,7 @@ This module focuses on:
 5. Anomaly Detection using Isolation Forest
 6. Threshold-Based Cloud Cost Alerts
 
-## Technologies Used
+### Technologies Used
 - Python
 - Pandas
 - NumPy
@@ -23,14 +33,13 @@ This module focuses on:
 - Matplotlib
 - Seaborn
 
-## Project Structure
+### Project Structure
 ```text
 FinOps Flow/
-├── requirements.txt
 ├── README.md
-├── venv/
+├── requirements.txt
+├── hello.py
 └── module3_advanced_analytics/
-    ├── data/
     ├── output/
     ├── unit_economics.py
     ├── anomaly_detection.py
@@ -38,32 +47,19 @@ FinOps Flow/
     └── main.py
 ```
 
-## Installation
-Install the required libraries:
-
-```bash
-pip install -r requirements.txt
-```
-
-## Run the Project
-From the project root directory, execute:
-
+### Run the Project
 ```powershell
-.\venv\Scripts\python.exe .\module3_advanced_analytics\main.py
+pip install -r requirements.txt
+python module3_advanced_analytics/main.py
 ```
 
-## Output Files
-The module generates:
+### Output Files
+- unit_economics.csv
+- service_cost.csv
+- anomaly_results.csv
+- cost_alerts.csv
 
-- `unit_economics.csv` – Daily cloud cost and user economics.
-- `service_cost.csv` – Service-wise cloud cost distribution.
-- `anomaly_results.csv` – Detected cost anomalies.
-- `cost_alerts.csv` – Threshold-based cost alerts.
+**Project Status:** Module 3 developed and tested using synthetic/demo data. Integration with actual billing and operational data is pending.
 
-## Current Status
-Module 3 has been successfully developed and tested using synthetic/demo data.
-
-Integration with actual billing and operational user data is pending.
-
-## Team Project
-FinOpsFlow – Cloud Financial Operations and Analytics.
+## Skills
+Python | SQL | HTML | CSS | JavaScript | Data Analytics
