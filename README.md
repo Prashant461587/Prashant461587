@@ -63,3 +63,6 @@ python module3_advanced_analytics/main.py
 
 ## Skills
 Python | SQL | HTML | CSS | JavaScript | Data Analytics
+
+## Today's Update
+Today I improved the project structure and added new features for expense tracking. I also fixed small bugs and updated the documentation to make it easier for new users.
