@@ -31,3 +31,15 @@ my_expenses = [
     {"amount": 800, "category": "Food"},
 ]
 dashboard_summary(my_expenses)
+
+# Dashboard analytics summary section
+def get_dashboard_summary(total_income, total_expense):
+    """Calculate savings and expense percentage for dashboard"""
+    savings = total_income - total_expense
+    expense_percentage = (total_expense / total_income * 100) if total_income > 0 else 0
+    return {
+        "total_income": total_income,
+        "total_expense": total_expense,
+        "savings": savings,
+        "expense_percentage": round(expense_percentage, 2)
+    }
