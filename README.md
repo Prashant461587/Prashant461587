@@ -66,3 +66,10 @@ Python | SQL | HTML | CSS | JavaScript | Data Analytics
 
 ## Today's Update
 Today I improved the project structure and added new features for expense tracking. I also fixed small bugs and updated the documentation to make it easier for new users.
+
+## Dashboard Analytics
+
+The dashboard now includes an analytics summary feature.
+It calculates total income, total expenses, and overall savings.
+It also shows the expense percentage to help users track spending habits.
+This feature makes it easier to understand financial health at a glance.
