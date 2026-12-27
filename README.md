@@ -75,3 +75,7 @@ It also shows the expense percentage to help users track spending habits.
 This feature makes it easier to understand financial health at a glance.
 
 FinOpsFlow is a simple finance management application designed to help users track income, expenses, and savings easily. It provides a clean dashboard, expense categories, and useful insights for better budgeting. This project is built for learning modern web development, improving coding skills, and practicing daily GitHub commits consistently every day.
+
+## Future Plans
+
+In the future, I want to add user login, monthly reports, budget alerts, and data export features to FinOpsFlow. I also plan to improve the user interface, add dark mode, and make the application fully responsive so users can manage their daily finances comfortably from any device.
