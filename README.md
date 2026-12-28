@@ -79,3 +79,7 @@ FinOpsFlow is a simple finance management application designed to help users tra
 ## Future Plans
 
 In the future, I want to add user login, monthly reports, budget alerts, and data export features to FinOpsFlow. I also plan to improve the user interface, add dark mode, and make the application fully responsive so users can manage their daily finances comfortably from any device.
+
+## How to Use
+
+After opening FinOpsFlow, users can add their income and expenses by entering the amount, category, and date. The dashboard automatically updates the total balance and shows a clear summary, helping users understand where their money is going and plan their monthly budget better.
