@@ -83,3 +83,7 @@ In the future, I want to add user login, monthly reports, budget alerts, and dat
 ## How to Use
 
 After opening FinOpsFlow, users can add their income and expenses by entering the amount, category, and date. The dashboard automatically updates the total balance and shows a clear summary, helping users understand where their money is going and plan their monthly budget better.
+
+## Project Goal
+
+The goal of FinOpsFlow is to help users track their income and expenses in a simple and organized way. It makes daily finance management easier by showing where the money is coming from and where it is being spent.
