@@ -87,3 +87,9 @@ After opening FinOpsFlow, users can add their income and expenses by entering th
 ## Project Goal
 
 The goal of FinOpsFlow is to help users track their income and expenses in a simple and organized way. It makes daily finance management easier by showing where the money is coming from and where it is being spent.
+
+## Problem It Solves
+
+Many people spend money daily but don't know where it goes.
+FinOpsFlow helps users record every income and expense,
+so they can see their total balance and control unnecessary spending.
